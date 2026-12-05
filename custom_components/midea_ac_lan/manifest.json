@@ -14,7 +14,7 @@
     "midealan"
   ],
   "requirements": [
-    "midea-lan@git+https://github.com/RoanWambackPersonal/midea-lan.git@6c8776de496d88324c0ce4a7680df05d9da73682"
+    "midea-lan@git+https://github.com/RoanWambackPersonal/midea-lan.git@0aa49541afe327a9735259fe3be8b8c41ad40a66"
   ],
-  "version": "2026.11.0-pool.2"
+  "version": "2026.11.0-pool.3"
 }
