@@ -16,5 +16,5 @@
   "requirements": [
     "midea-lan@git+https://github.com/RoanWambackPersonal/midea-lan.git@fix/c3-171000au-51-byte-status"
   ],
-  "version": "2026.11.0"
+  "version": "2026.11.0-pool.1"
 }
