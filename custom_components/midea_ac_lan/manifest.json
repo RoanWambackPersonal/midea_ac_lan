@@ -14,7 +14,7 @@
     "midealan"
   ],
   "requirements": [
-    "midea-lan@git+https://github.com/RoanWambackPersonal/midea-lan.git@fix/c3-171000au-51-byte-status"
+    "midea-lan@git+https://github.com/RoanWambackPersonal/midea-lan.git@6c8776de496d88324c0ce4a7680df05d9da73682"
   ],
-  "version": "2026.11.0-pool.1"
+  "version": "2026.11.0-pool.2"
 }
